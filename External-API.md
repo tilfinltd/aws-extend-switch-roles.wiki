@@ -1,5 +1,3 @@
-# Extenal API
-
 ## Config sender extension
 
 ### Example
