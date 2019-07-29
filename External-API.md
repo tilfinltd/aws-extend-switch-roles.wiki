@@ -22,6 +22,7 @@ If the sending processing does not wait for a moment, the other extensions may n
 ```
 
 #### js/background.js
+
 ```js
 const AESR_ExtensionId = "<AWS Extend Switch Roles extension ID>";
 
@@ -53,6 +54,10 @@ image = "https://via.placeholder.com/150"
   }, 10000);
 });
 ```
+
+**AWS Extend Switch Roles extension ID**
+- **Chrome Extension** `jpmkfafbacpgapdghgdpembnojdlgkdl`
+- **Firefox Add-on** `aws-extend-switch-roles@toshi.tilfin.com`
 
 ### Allow access from custom extension
 1. Open the option page of AWS Extend Switch Roles
