@@ -62,3 +62,7 @@ image = "https://via.placeholder.com/150"
 ### Allow access from custom extension
 1. Open the option page of AWS Extend Switch Roles
 2. Input the sender extension ID into **Config sender extension ID**
+
+### Example extension
+
+https://github.com/tilfinltd/aesr-config-sender
